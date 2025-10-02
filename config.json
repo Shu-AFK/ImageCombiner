@@ -1,0 +1,9 @@
+{
+  "folder_path": "/home/user/images",
+  "filenames": [
+    "first.jpg",
+    "second.png",
+    "third.jpeg"
+  ],
+  "output_file": "/home/user/output/combined.jpg"
+}
